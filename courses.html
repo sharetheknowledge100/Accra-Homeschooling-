@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Accra Homeschooling Academy</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; color: #333; background-color: #f4f4f4; }
+        header { background-color: #007bff; color: white; padding: 30px; text-align: center; }
+        nav { background-color: #0056b3; padding: 15px; }
+        nav ul { list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; flex-wrap: wrap; }
+        nav ul li { margin: 10px 20px; }
+        nav ul li a { color: white; text-decoration: none; font-weight: bold; font-size: 1.1em; }
+        nav ul li a:hover { text-decoration: underline; }
+        .current { color: #ffc107; pointer-events: none; }
+        .container { max-width: 1200px; margin: 40px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        .course-level { margin-bottom: 60px; padding: 30px; background: #f8f9fa; border-radius: 8px; border-left: 5px solid #007bff; }
+        .course-level h2 { color: #007bff; border-bottom: 3px solid #007bff; padding-bottom: 10px; margin-top: 0; }
+        .subjects { column-count: 2; column-gap: 40px; margin: 20px 0; }
+        .subjects li { margin-bottom: 10px; }
+        .pricing { background: #e9ecef; padding: 20px; border-radius: 8px; margin: 25px 0; font-size: 1.2em; font-weight: bold; text-align: center; }
+        .cta { text-align: center; margin: 50px 0; }
+        .cta a { background-color: #007bff; color: white; padding: 15px 40px; text-decoration: none; font-weight: bold; border-radius: 5px; font-size: 1.2em; margin: 0 10px; }
+        footer { background-color: #343a40; color: white; padding: 30px; text-align: center; }
+        footer a { color: #ffc107; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Accra Homeschooling Academy</h1>
+        <p>Flexible Cambridge International online homeschooling for families in Ghana (Ages 4–18)</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html" class="current">Courses</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="enrolment-fees.html">Enrolment & Fees</a></li>
+            <li><a href="events.html">Open Events</a></li>
+            <li><a href="success-stories.html">Success Stories</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1 style="text-align:center; color:#007bff;">Our Courses</h1>
+        <p style="text-align:center; font-size:1.2em;">World-class Cambridge International education delivered flexibly online — perfect for Ghanaian families seeking personalised homeschooling.</p>
+
+        <div class="course-level" id="primary">
+            <h2>Cambridge Primary (Ages 4–11)</h2>
+            <p>A joyful and engaging introduction to learning that builds strong foundations in core skills while nurturing curiosity and confidence.</p>
+            <p><strong>Key Features:</strong></p>
+            <ul>
+                <li>Broad, balanced curriculum with interactive lessons</li>
+                <li>Focus on English, Mathematics, Science, and Global Perspectives</li>
+                <li>Creative subjects: Art & Design, Music, Computing</li>
+                <li>Progress checked through Cambridge Primary Checkpoint (optional)</li>
+            </ul>
+            <p><strong>Core & Popular Subjects:</strong></p>
+            <ul class="subjects">
+                <li>English</li>
+                <li>Mathematics</li>
+                <li>Science</li>
+                <li>Global Perspectives</li>
+                <li>Art & Design</li>
+                <li>Computing/ICT</li>
+                <li>Physical Education</li>
+                <li>Music</li>
+            </ul>
+            <div class="pricing">Full Programme: GHS 5,800 per year</div>
+        </div>
+
+        <div class="course-level" id="lower-secondary">
+            <h2>Cambridge Lower Secondary (Ages 11–14)</h2>
+            <p>Deeper subject knowledge and critical thinking skills to prepare students for IGCSE success.</p>
+            <p><strong>Key Features:</strong></p>
+            <ul>
+                <li>Develops independent learning and research skills</li>
+                <li>Optional Cambridge Lower Secondary Checkpoint exams</li>
+                <li>Strong emphasis on English, Maths, and Science</li>
+            </ul>
+            <p><strong>Core & Popular Subjects:</strong></p>
+            <ul class="subjects">
+                <li>English</li>
+                <li>Mathematics</li>
+                <li>Coordinated Science (Biology, Chemistry, Physics)</li>
+                <li>Global Perspectives</li>
+                <li>History</li>
+                <li>Geography</li>
+                <li>ICT/Computer Science</li>
+                <li>French (or other language)</li>
+            </ul>
+            <div class="pricing">Full Programme: GHS 8,500 per year</div>
+        </div>
+
+        <div class="course-level" id="igcse">
+            <h2>Cambridge IGCSE (Ages 14–16)</h2>
+            <p>Internationally recognised qualifications that open doors to A Levels and universities worldwide.</p>
+            <p><strong>Key Features:</strong></p>
+            <ul>
+                <li>Students typically take 7–10 subjects</li>
+                <li>Exams taken as private candidates at British Council Ghana</li>
+                <li>Graded A*–G with high pass rates among our students</li>
+            </ul>
+            <p><strong>Popular Subjects:</strong></p>
+            <ul class="subjects">
+                <li>English Language</li>
+                <li>English Literature</li>
+                <li>Mathematics</li>
+                <li>Biology</li>
+                <li>Chemistry</li>
+                <li>Physics</li>
+                <li>Business Studies</li>
+                <li>Economics</li>
+                <li>Computer Science</li>
+                <li>French</li>
+                <li>Art & Design</li>
+                <li>Geography</li>
+            </ul>
+            <div class="pricing">GHS 1,900 per subject per year</div>
+        </div>
+
+        <div class="course-level" id="a-level">
+            <h2>Cambridge AS & A Level (Ages 16–18)</h2>
+            <p>Advanced qualifications accepted by top universities in Ghana, UK, USA, Canada, and beyond.</p>
+            <p><strong>Key Features:</strong></p>
+            <ul>
+                <li>Usually 3–4 subjects studied in depth</li>
+                <li>Excellent preparation for university entrance</li>
+                <li>Exams at British Council centres in Ghana</li>
+            </ul>
+            <p><strong>Popular Subjects:</strong></p>
+            <ul class="subjects">
+                <li>Mathematics</li>
+                <li>Further Mathematics</li>
+                <li>Biology</li>
+                <li>Chemistry</li>
+                <li>Physics</li>
+                <li>Economics</li>
+                <li>Business</li>
+                <li>Psychology</li>
+                <li>Law</li>
+                <li>English Literature</li>
+                <li>Computer Science</li>
+                <li>Sociology</li>
+            </ul>
+            <div class="pricing">GHS 2,600 per subject per year</div>
+        </div>
+
+        <div class="cta">
+            <p><strong>Ready to give your child a world-class education with Ghanaian flexibility?</strong></p>
+            <a href="enrolment-fees.html">View Full Fees & Enrolment</a>
+            <a href="contact.html" style="background-color: #28a745;">Contact Us for Advice</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Accra Homeschooling Academy. All rights reserved.</p>
+        <p><a href="index.html">Home</a> | <a href="contact.html">Contact</a> | <a href="enrolment-fees.html">Enrolment</a></p>
+    </footer>
+
+</body>
+</html>

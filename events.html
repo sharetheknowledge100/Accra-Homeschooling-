@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Events - Accra Homeschooling Academy</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; color: #333; background-color: #f4f4f4; }
+        header { background-color: #007bff; color: white; padding: 30px; text-align: center; }
+        nav { background-color: #0056b3; padding: 15px; }
+        nav ul { list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; flex-wrap: wrap; }
+        nav ul li { margin: 10px 20px; }
+        nav ul li a { color: white; text-decoration: none; font-weight: bold; font-size: 1.1em; }
+        nav ul li a:hover { text-decoration: underline; }
+        .current { color: #ffc107; pointer-events: none; }
+        .container { max-width: 1200px; margin: 40px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        .event-list { margin: 40px 0; }
+        .event { background: #f8f9fa; border-left: 5px solid #007bff; padding: 20px; margin-bottom: 30px; border-radius: 8px; }
+        .event h3 { color: #007bff; margin-top: 0; }
+        .event-date { font-weight: bold; color: #0056b3; font-size: 1.1em; }
+        .cta { text-align: center; margin: 40px 0; }
+        .cta a { background-color: #007bff; color: white; padding: 15px 40px; text-decoration: none; font-weight: bold; border-radius: 5px; font-size: 1.2em; }
+        .form-note { font-style: italic; margin-top: 20px; }
+        footer { background-color: #343a40; color: white; padding: 30px; text-align: center; }
+        footer a { color: #ffc107; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Accra Homeschooling Academy</h1>
+        <p>Flexible Cambridge International online homeschooling for families in Ghana (Ages 4–18)</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="enrolment-fees.html">Enrolment & Fees</a></li>
+            <li><a href="events.html" class="current">Open Events</a></li>
+            <li><a href="success-stories.html">Success Stories</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1 style="text-align:center; color:#007bff;">Open Events & Webinars</h1>
+        <p style="text-align:center; font-size:1.2em;">Join us live or watch recordings to discover how Cambridge homeschooling can work for your family.</p>
+
+        <p style="text-align:center;">Our free virtual events are perfect for parents considering homeschooling in Ghana. You'll get a full overview, see the online platform, hear from current families, and ask questions in real time.</p>
+
+        <div class="event-list">
+
+            <div class="event">
+                <h3>Introduction to Cambridge Homeschooling in Ghana</h3>
+                <p class="event-date">Thursday, January 16, 2026 – 7:00 PM – 8:30 PM (GMT)</p>
+                <p>Ideal for new families. Learn about the Cambridge curriculum, daily routine, support system, and exam process in Ghana.</p>
+                <p><strong>Register:</strong> <a href="#register" style="color:#007bff; font-weight:bold;">Free Registration</a></p>
+            </div>
+
+            <div class="event">
+                <h3>IGCSE & A Level Information Evening</h3>
+                <p class="event-date">Wednesday, January 29, 2026 – 6:30 PM – 8:00 PM (GMT)</p>
+                <p>Focused on secondary qualifications. Subject choices, exam centres (British Council), university recognition, and success tips.</p>
+                <p><strong>Register:</strong> <a href="#register" style="color:#007bff; font-weight:bold;">Free Registration</a></p>
+            </div>
+
+            <div class="event">
+                <h3>Parent Q&A with Current Homeschooling Families</h3>
+                <p class="event-date">Saturday, February 8, 2026 – 10:00 AM – 11:30 AM (GMT)</p>
+                <p>Hear real experiences from Ghanaian parents and students. Ask anything in this informal session.</p>
+                <p><strong>Register:</strong> <a href="#register" style="color:#007bff; font-weight:bold;">Free Registration</a></p>
+            </div>
+
+            <div class="event">
+                <h3>On-Demand Recording: Getting Started with Primary Homeschooling</h3>
+                <p>Watch anytime. A full walkthrough of our Primary programme for ages 4–11.</p>
+                <p><a href="https://example.com/primary-recording" target="_blank" style="color:#007bff; font-weight:bold;">Watch Recording Now</a> (replace with your actual video link)</p>
+            </div>
+
+        </div>
+
+        <div class="cta" id="register">
+            <h2>Register for an Upcoming Event</h2>
+            <p>Fill in your details below and we’ll send you the Zoom link and reminder.</p>
+            
+            <!-- Simple form - replace action with your preferred service -->
+            <form action="https://formspree.io/f/your-form-id" method="POST" style="max-width:600px; margin:0 auto;">
+                <input type="text" name="name" placeholder="Your Full Name" required style="width:100%; padding:12px; margin:10px 0; border:1px solid #ddd; border-radius:5px;"><br>
+                <input type="email" name="email" placeholder="Your Email Address" required style="width:100%; padding:12px; margin:10px 0; border:1px solid #ddd; border-radius:5px;"><br>
+                <input type="tel" name="phone" placeholder="Phone Number (WhatsApp preferred)" style="width:100%; padding:12px; margin:10px 0; border:1px solid #ddd; border-radius:5px;"><br>
+                <select name="event" required style="width:100%; padding:12px; margin:10px 0; border:1px solid #ddd; border-radius:5px;">
+                    <option value="">Select Event</option>
+                    <option value="Jan 16 Intro">January 16 – Introduction to Homeschooling</option>
+                    <option value="Jan 29 IGCSE">January 29 – IGCSE & A Level Evening</option>
+                    <option value="Feb 8 Q&A">February 8 – Parent Q&A</option>
+                </select><br>
+                <button type="submit" style="background:#007bff; color:white; padding:15px 40px; border:none; border-radius:5px; font-size:1.1em; cursor:pointer;">Register Now</button>
+            </form>
+            
+            <p class="form-note">We respect your privacy. Your details will only be used to send event information.</p>
+        </div>
+
+        <div style="text-align:center; margin-top:40px;">
+            <p>Can’t attend live? All events are recorded and available on-demand.</p>
+            <p><a href="contact.html">Contact us</a> if you have specific questions or need a one-on-one consultation.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Accra Homeschooling Academy. All rights reserved.</p>
+        <p><a href="contact.html">Contact Us</a> | <a href="faq.html">FAQ</a> | <a href="index.html">Home</a></p>
+    </footer>
+
+</body>
+</html>
